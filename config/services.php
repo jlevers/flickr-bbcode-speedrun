@@ -38,7 +38,7 @@ return [
     'flickr' => [
         'api_key' => env('FLICKR_API_KEY'),
         'api_secret' => env('FLICKR_API_SECRET'),
-        'endpoint' => 'https://api.flickr.com/services',
+        'endpoint' => 'https://www.flickr.com/services/rest',
     ]
 
 ];
